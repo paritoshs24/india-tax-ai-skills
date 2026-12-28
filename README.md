@@ -2,7 +2,7 @@
 
 Production-tested AI agent skills, verified `uv run` CLI helper scripts, and live Income Tax Portal automation playbooks for Indian taxpayers with US/foreign equity (RSU, ESPP, DRIP, foreign brokerage accounts).
 
-> **Zero-PII Guarantee:** This repository contains **only** reusable workflows, rules, and CLI tooling — no personal tax data, PANs, account numbers, workbooks, or credentials.
+> **Zero-PII Guarantee:** This repository contains **only** reusable workflows, statutory rules, and CLI tooling — no personal tax data, PANs, account numbers, workbooks, or credentials.
 
 ---
 
@@ -30,7 +30,13 @@ End-to-end preparation, CSV generation, JSON diffing, and 3-way verification wor
 
 ## Quick Setup
 
-### Antigravity / Gemini CLI
+### 1. Download or Clone
+- Download the latest ZIP from [Releases](../../releases) or click **Code → Download ZIP**, or clone:
+  ```bash
+  git clone https://github.com/paritoshs24/india-tax-ai-skills.git
+  ```
+
+### 2. Install in Antigravity / Gemini CLI
 Copy the skill folders into your local global skills directory:
 
 ```powershell
@@ -38,7 +44,7 @@ Copy-Item -Recurse .\skills\india-fast-ds-2026 "$env:USERPROFILE\.gemini\config\
 Copy-Item -Recurse .\skills\india-itr-foreign-assets "$env:USERPROFILE\.gemini\config\skills\"
 ```
 
-### Run Helper CLIs (requires [`uv`](https://docs.astral.sh/uv/))
+### 3. Run Helper CLIs (requires [`uv`](https://docs.astral.sh/uv/))
 
 ```powershell
 # FAST-DS 2026 helper
@@ -55,5 +61,10 @@ uv run --with openpyxl --with pypdf python skills/india-itr-foreign-assets/scrip
 
 ---
 
-## Access & Sharing
-This is a **private repository** restricted to approved collaborators. Do not redistribute without permission.
+## Disclaimer (Not Formal Tax or Legal Advice)
+This repository is provided strictly for **educational, workflow automation, and reconciliation assistance**. It does **not** constitute formal tax, legal, or Chartered Accountant (CA) advice. Indian tax statutes, CBDT notifications/FAQs, and Income Tax Portal schemas change frequently — always verify calculations, eligibility, and disclosures against official CBDT publications and consult a qualified Chartered Accountant before filing.
+
+---
+
+## License
+Released under the [MIT License](LICENSE). Contributions, bug reports, and PRs are welcome!
